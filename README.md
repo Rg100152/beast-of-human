@@ -8,7 +8,9 @@
 
 ## 🎮 Play Now
 
-Open `index.html` in your mobile browser, or host the folder on any static host.
+**[▶ Play in Browser](https://rg100152.github.io/beast-of-human/)**
+
+Or open `index.html` locally.
 
 ## ✨ Features
 
