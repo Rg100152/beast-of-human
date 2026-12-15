@@ -65,7 +65,9 @@ MIT — free for everyone, forever.
 - Generated via Web Audio API (no external files).
 
 ### Developer
-- **Your Name** — [GitHub](https://github.com/yourusername)
+- **RAJ GAUTAM** — [GitHub](https://github.com/Rg100152)
+
+  Student at Veer Bahadur Singh Purvanchal University, Jaunpur, U.P. Interested in pentesting, exploring tools, and Linux distros.
 
 ## 📸 Gameplay Screenshot
 
