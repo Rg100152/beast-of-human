@@ -304,6 +304,9 @@ canvas {
 <script>
 (function(){
 'use strict';
+window.addEventListener('error', (e) => {
+    console.error('GAME ERROR:', e.message, e.filename, e.lineno);
+});
 
 // =====================================================
 // SETUP
@@ -1554,6 +1557,7 @@ document.getElementById('victoryRestartBtn').addEventListener('click', startGame
 
 initLevel(1);
 state = 'menu';
+console.log('Game initialized, state:', state);
 preloadBackgrounds();
 requestAnimationFrame(loop);
 
