@@ -1,5 +1,13 @@
 # 🧟 BEAST OF HUMAN
 
+<p align="center">
+  <img src="assets/logo.png" alt="BEAST OF HUMAN Logo" width="160">
+</p>
+
+<p align="center">
+  <img src="assets/banner.png" alt="BEAST OF HUMAN Banner" width="100%">
+</p>
+
 **100-Level Open Source Mobile Survival Shooter**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -58,3 +66,11 @@ MIT — free for everyone, forever.
 
 ### Developer
 - **Your Name** — [GitHub](https://github.com/yourusername)
+
+## 📸 Gameplay Screenshot
+
+![BEAST OF HUMAN Gameplay](assets/screenshot.png)
+
+## ❤️ A Note for Open Source Lovers
+
+This game is built with love for everyone who believes that great games should be free, open, and shared. If you are an open source lover, this project is yours too. Fork it, improve it, share it, and keep the spirit of free software alive. Every star, every contribution, and every kind word means the world. Thank you for being part of this journey. 🧟❤️
