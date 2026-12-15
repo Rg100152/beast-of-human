@@ -1,0 +1,10 @@
+{
+  "name": "beast-of-human",
+  "version": "1.0.0",
+  "description": "100-level open source mobile survival shooter.",
+  "type": "module",
+  "scripts": {
+    "serve": "npx serve ."
+  },
+  "license": "MIT"
+}

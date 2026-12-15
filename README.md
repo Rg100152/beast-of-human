@@ -1,0 +1,58 @@
+# 🧟 BEAST OF HUMAN
+
+**100-Level Open Source Mobile Survival Shooter**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen)](https://github.com/yourusername/beast-of-human)
+[![Mobile](https://img.shields.io/badge/Mobile-Touch%20Ready-blue)](https://github.com/yourusername/beast-of-human)
+
+## 🎮 Play Now
+
+Open `index.html` in your mobile browser, or host the folder on any static host.
+
+## ✨ Features
+
+- 100 levels with 10 themes.
+- 6 zombie types with level-based progression.
+- Mobile-first touch controls (D-Pad + Fire Button).
+- Procedural level environments (trees, graves, moon phases).
+- Armor + Health dual-bar system.
+- Gem collection and score system.
+- 100% free, open source, MIT licensed.
+
+## 🚀 Quick Start
+
+```bash
+git clone https://github.com/yourusername/beast-of-human.git
+cd beast-of-human
+# Open index.html in a browser, or:
+npx serve .
+```
+
+## 🏗️ Tech Stack
+
+- HTML5 Canvas 2D
+- Vanilla JavaScript (no framework dependency)
+- Web Audio API (no audio files needed)
+- Procedural asset generation
+
+## 🤝 Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 📄 License
+
+MIT — free for everyone, forever.
+
+## 🙏 Credits
+
+### Art Assets (CC0 — Public Domain)
+- Zombie sprites — [Topdown Tile 50](https://topdowntile.com) (CC0)
+- Backgrounds — [OpenGameArt](https://opengameart.org) (CC0)
+- UI elements — [Kenney](https://kenney.nl) (CC0)
+
+### Sound
+- Generated via Web Audio API (no external files).
+
+### Developer
+- **Your Name** — [GitHub](https://github.com/yourusername)
